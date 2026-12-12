@@ -1,31 +1,39 @@
-# 👋 Hi, I'm Rohit!
+# Rohit Ratheesh
 
-🎓 I'm a **BCA student at Christ University** passionate about technology, programming, and building impactful digital solutions.  
-💻 I love working on **web development, Android apps, and cybersecurity** projects.  
-🚀 Currently, I'm focusing on improving my skills in **JavaScript (Node.js)**, **Kotlin**, and **C++ (DSA)**.
+**Backend & full-stack development · Final-year BCA student at CHRIST University**
 
----
+I build web applications and automation tools. My recent work includes a support email workflow that tracks retries in PostgreSQL and a Chrome extension that helps me review coding problems I’ve solved.
 
-### 🧠 What I’m Currently Learning
-- Full-stack web development (Node.js + React)
-- Data Structures and Algorithms (C++)
+[LinkedIn](https://linkedin.com/in/rohit-ratheesh) · [Email](mailto:rohitratheesh6@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/22405935)
 
+## Featured projects
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rohit-ratheesh) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/22405935) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohitratheesh6@gmail.com) 
+### AI Customer Support Automation
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rohitx06&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rohitx06&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitx06&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+A Python service that reads incoming Gmail messages, classifies support requests, and drafts replies using a knowledge base. It routes requests that need human review to the support team.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I used the Gmail message ID and an atomic PostgreSQL operation to claim each email before processing. This lets the poller skip emails already handled or in progress and retry failed attempts.
 
----
-[![](https://visitcount.itsvg.in/api?id=rohitx06&icon=7&color=0)](https://visitcount.itsvg.in)
+**Built with** Python, Pydantic AI, Anthropic, Gmail API, and Supabase PostgreSQL.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Add your links here: [Live demo](https://harbor-pine-support.onrender.com/) · [Source code](https://github.com/rohitx06/ai-customer-support) 
+
+### LeetRecall
+
+A Chrome extension I built after noticing that I could understand a coding solution one day and struggle to reproduce it a week later. It helps me revisit solved LeetCode problems through spaced repetition.
+
+**Built with** JavaScript, Chrome Extensions APIs, and GraphQL.
+
+<!-- Add your link here: [Source code](YOUR_LEETRECALL_REPO_URL) -->
+
+## Tools I work with
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, C++ |
+| Backend | Node.js, Express, FastAPI |
+| Frontend and mobile | React, React Native, Expo |
+| Data | PostgreSQL, Supabase, MongoDB |
+| Development and cloud | Git, Docker, AWS |
+
+I'm currently learning Go for backend development and practicing data structures and algorithms in C++.
